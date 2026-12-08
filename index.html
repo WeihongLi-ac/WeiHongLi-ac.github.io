@@ -461,7 +461,7 @@
             margin: 2rem 0 0;
         }
         
-        .opportunities h3 {
+        .opportunities-title {
             color: #132a45;
             font-size: clamp(1.375rem, 2.2vw, 1.65rem);
             line-height: 1.25;
@@ -488,10 +488,86 @@
             color: #041e42;
         }
 
-        .opportunities p:last-child a:last-child {
+        .opportunities-title a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .opportunities-title a:hover {
+            text-decoration: underline;
+        }
+
+        .postdoc-opening {
+            margin-bottom: 1.25rem;
+            padding: clamp(0.875rem, 2vw, 1.125rem);
+            border: 1px solid #cbd9e7;
+            border-radius: 10px;
+            background: #fff;
+        }
+
+        .postdoc-opening h3 {
+            margin-bottom: 0.45rem;
+            color: #132a45;
+            font-size: 1.1875rem;
+            line-height: 1.3;
+        }
+
+        .postdoc-opening > p {
+            margin-bottom: 0.875rem;
+            text-wrap: pretty;
+        }
+
+        .postdoc-actions {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .postdoc-deadline {
+            color: #455f78;
+            font-size: 0.875rem;
+            line-height: 1.35;
+        }
+
+        .postdoc-deadline time {
+            display: block;
+            margin-top: 0.125rem;
+            color: #132a45;
+            font-weight: 650;
+        }
+
+        .opportunities .postdoc-apply {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 2.75rem;
+            padding: 0.625rem 0.875rem;
+            border-radius: 8px;
+            background: #153b60;
+            color: #fff;
+            font-size: 0.9375rem;
+            font-weight: 600;
+            line-height: 1.35;
+            text-decoration: none;
+        }
+
+        .opportunities .postdoc-apply:hover {
+            background: #0b2947;
+            color: #fff;
+        }
+
+        .opportunities-more {
             display: block;
             margin-top: 0.75rem;
             font-weight: 600;
+        }
+
+        @media (max-width: 480px) {
+            .postdoc-apply {
+                width: 100%;
+            }
         }
         
         /* Contact Section */
@@ -766,11 +842,19 @@
                 </section>
 
                 <!-- Opportunities Section -->
-                <section id="opportunities" class="opportunities">
-                    <h3><a href="recruiting.html" style="color: inherit; text-decoration: none;">PhD & Research Opportunities</a></h3>
+                <section id="opportunities" class="opportunities" aria-labelledby="opportunities-heading">
+                    <h2 id="opportunities-heading" class="opportunities-title"><a href="recruiting.html">PhD &amp; Research Opportunities</a></h2>
+                    <article class="postdoc-opening" aria-labelledby="postdoc-opening-heading">
+                        <h3 id="postdoc-opening-heading">Fully funded Postdoc</h3>
+                        <p>Work with <a class="keep-together" href="http://dimadamen.github.io/">Prof. Dima Damen</a> and me in MaVi.</p>
+                        <div class="postdoc-actions">
+                            <p class="postdoc-deadline">Application deadline <time datetime="2026-12-21">21 December 2026</time></p>
+                            <a class="postdoc-apply" href="https://www.bristol.ac.uk/jobs/find/details/?jobId=392459&amp;jobTitle=Senior%20Research%20Associate">Apply on Bristol Jobs</a>
+                        </div>
+                    </article>
                     <p>
                         I am actively seeking highly self-motivated PhD students, Postdoc, visiting researchers, and research interns
-                        to join our team at the University of Bristol. We have GPU (H200) support from Isambard-AI, the best supercomputer in the UK. We work on exciting areas including:
+                        to join our team at the University of Bristol. We have GPU support from Isambard-AI (<strong>5000 H200</strong>), the best supercomputer in the UK. We work on exciting areas including:
                     </p>
                     <ul>
                         <li>Physical AI</li>
@@ -784,7 +868,7 @@
                     </ul>
                     <p>
                         <strong>Interested?</strong> Fill this <a href="https://docs.google.com/forms/d/e/1FAIpQLSeueI4kdXnJxqFL6viIbqwU1eaFEmVZi-xHPGxLydtZOnCFVQ/viewform?usp=header">form</a> to apply or feel free to <a href="mailto:whli.bristol@gmail.com">email me</a> to discuss these opportunities!
-                        <a href="recruiting.html">Learn more about available positions →</a>
+                        <a class="opportunities-more" href="recruiting.html">Learn more about available positions →</a>
                     </p>
                 </section>
             </div>
