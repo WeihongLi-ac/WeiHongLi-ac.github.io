@@ -79,16 +79,6 @@ html {
     }
 }
 
-@media (max-width: 768px) {
-    .hero-backdrop {
-        inset: 0;
-    }
-
-    .hero-banner {
-        opacity: 0.78;
-    }
-}
-
 @media (min-width: 769px) {
     .page-header {
         padding-block: var(--site-nav-height, 4.5rem) 0;
