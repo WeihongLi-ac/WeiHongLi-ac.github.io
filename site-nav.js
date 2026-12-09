@@ -1,5 +1,23 @@
 (() => {
     const navigation = document.querySelector('.site-nav');
+    const pageHeader = document.querySelector('.page-header, .research-hero');
+
+    function updateStickyOffset() {
+        const headerSticky = pageHeader && window.getComputedStyle(pageHeader).position === 'sticky';
+        const offset = headerSticky
+            ? pageHeader.offsetHeight
+            : (navigation ? navigation.offsetHeight : 72);
+        document.documentElement.style.setProperty('--site-sticky-offset', `${offset}px`);
+    }
+
+    updateStickyOffset();
+    window.addEventListener('resize', updateStickyOffset, { passive: true });
+    if ('ResizeObserver' in window) {
+        const ro = new ResizeObserver(updateStickyOffset);
+        if (pageHeader) ro.observe(pageHeader);
+        if (navigation) ro.observe(navigation);
+    }
+
     const toggle = navigation?.querySelector('.site-nav__toggle');
     const links = navigation?.querySelector('.site-nav__links');
     if (!toggle || !links) return;

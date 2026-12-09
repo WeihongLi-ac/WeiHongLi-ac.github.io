@@ -13,14 +13,14 @@
     <meta property="og:url" content="https://WeihongLi-ac.github.io/">
     <meta property="og:title" content="Dr. Wei-Hong Li | Computer Vision & Machine Learning">
     <meta property="og:description" content="Professor at University of Bristol, specializing in universal representation learning, multi-task learning, and 3D-aware computer vision.">
-    <meta property="og:image" content="https://WeihongLi-ac.github.io/images/MyPic.png">
+    <meta property="og:image" content="https://WeihongLi-ac.github.io/images/profile.jpg">
     
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://WeihongLi-ac.github.io/">
     <meta property="twitter:title" content="Dr. Wei-Hong Li | Computer Vision & Machine Learning">
     <meta property="twitter:description" content="Professor at University of Bristol, specializing in universal representation learning, multi-task learning, and 3D-aware computer vision.">
-    <meta property="twitter:image" content="https://WeihongLi-ac.github.io/images/MyPic.png">
+    <meta property="twitter:image" content="https://WeihongLi-ac.github.io/images/profile.jpg">
     
     <link rel="icon" href="/images/favicon.ico">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -55,40 +55,133 @@
         
         /* Hero Section */
         .hero > .container {
-            max-width: 75rem;
-            padding-inline: 1.25rem;
+            max-width: var(--site-max-width);
+            padding-inline: var(--site-gutter);
         }
 
         .hero-content {
             display: grid;
-            grid-template-columns: auto minmax(0, 1fr);
-            gap: clamp(2rem, 5vw, 4rem);
+            grid-template-columns: auto minmax(0, max-content);
+            justify-content: center;
+            gap: 2.35rem;
             align-items: center;
+        }
+
+        .hero-text h1 {
+            margin-bottom: 0.35rem;
+            font-size: 2.35rem;
         }
         
         .hero-text .subtitle {
-            margin-bottom: 0.9rem;
+            margin-bottom: 0.3rem;
             color: #dceafa;
-            font-size: clamp(1rem, 2vw, 1.2rem);
+            font-size: 1.05rem;
+            line-height: 1.38;
+        }
+
+        @media (min-width: 769px) {
+            .hero-text .subtitle {
+                white-space: nowrap;
+            }
+        }
+
+        .hero-meta {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.3rem 0.65rem;
+            margin-bottom: 0.55rem;
+            color: #bfd4eb;
+            font-size: 0.88rem;
+            line-height: 1.38;
+        }
+
+        .hero-meta i {
+            margin-right: 0.28rem;
+            color: #8cc4e8;
+            font-size: 0.9em;
+        }
+
+        .hero-meta a {
+            color: #e6f2ff;
+            text-decoration: underline;
+            text-decoration-color: rgb(255 255 255 / 35%);
+            text-underline-offset: 0.2em;
+        }
+
+        .hero-meta a:hover {
+            color: #fff;
+            text-decoration-color: currentColor;
+        }
+
+        .hero-meta__sep {
+            color: rgb(255 255 255 / 35%);
         }
         
         .hero-text .description {
-            margin-bottom: 1.35rem;
+            max-width: 59ch;
+            margin-bottom: 0.8rem;
+            font-size: 0.95rem;
+            line-height: 1.5;
         }
         
         .hero-buttons {
             display: flex;
-            gap: 0.7rem;
+            align-items: center;
+            gap: 0.6rem;
             flex-wrap: wrap;
+        }
+
+        .hero-buttons__divider {
+            width: 1px;
+            height: 1.5rem;
+            margin-inline: 0.15rem;
+            background: rgb(255 255 255 / 22%);
+        }
+
+        .hero-socials {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+
+        .hero-social-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2.5rem;
+            height: 2.5rem;
+            border: 1px solid rgb(255 255 255 / 32%);
+            border-radius: 8px;
+            background: rgb(255 255 255 / 6%);
+            color: #f4f9ff;
+            font-size: 1.04rem;
+            text-decoration: none;
+            transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .hero-social-link:hover {
+            background: rgb(255 255 255 / 16%);
+            border-color: rgb(255 255 255 / 55%);
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+        .hero-social-link svg {
+            display: block;
+            width: 1.6rem;
+            height: auto;
+            fill: currentColor;
         }
         
         .btn {
             display: inline-flex;
             align-items: center;
-            min-height: 2.75rem;
-            padding: 0.625rem 1rem;
+            min-height: 2.5rem;
+            padding: 0.5rem 0.95rem;
             border: 1px solid transparent;
             border-radius: 8px;
+            font-size: 0.925rem;
             text-decoration: none;
             font-weight: 600;
         }
@@ -113,12 +206,119 @@
         
         .profile-image {
             display: block;
-            width: clamp(10rem, 22vw, 17.5rem);
+            width: 13.25rem;
             height: auto;
             aspect-ratio: 1;
-            border-radius: 50%;
+            border-radius: 1.15rem;
             object-fit: cover;
-            border: 4px solid rgb(255 255 255 / 25%);
+            border: 2px solid rgb(255 255 255 / 22%);
+            box-shadow: 0 14px 34px rgb(2 10 24 / 42%);
+        }
+
+        @media (min-width: 769px) and (max-width: 1720px) {
+            .hero-content {
+                gap: 1.65rem;
+            }
+
+            .profile-image {
+                width: 10.5rem;
+                border-radius: 1rem;
+            }
+
+            .hero-text h1 {
+                margin-bottom: 0.25rem;
+                font-size: 1.85rem;
+            }
+
+            .hero-text .subtitle {
+                margin-bottom: 0.22rem;
+                font-size: 0.925rem;
+            }
+
+            .hero-meta {
+                margin-bottom: 0.42rem;
+                font-size: 0.825rem;
+            }
+
+            .hero-text .description {
+                max-width: 59ch;
+                margin-bottom: 0.65rem;
+                font-size: 0.875rem;
+                line-height: 1.48;
+            }
+
+            .hero-buttons {
+                gap: 0.5rem;
+            }
+
+            .hero-socials {
+                gap: 0.38rem;
+            }
+
+            .btn {
+                min-height: 2.25rem;
+                padding: 0.4rem 0.85rem;
+                font-size: 0.85rem;
+            }
+
+            .hero-social-link {
+                width: 2.25rem;
+                height: 2.25rem;
+                font-size: 0.95rem;
+            }
+
+            .hero-social-link svg {
+                width: 1.45rem;
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1180px) {
+            .hero-content {
+                gap: 1.2rem;
+            }
+
+            .profile-image {
+                width: 8.5rem;
+                border-radius: 0.9rem;
+            }
+
+            .hero-text h1 {
+                margin-bottom: 0.2rem;
+                font-size: 1.55rem;
+            }
+
+            .hero-text .subtitle {
+                margin-bottom: 0.18rem;
+                font-size: 0.84rem;
+            }
+
+            .hero-meta {
+                margin-bottom: 0.35rem;
+                font-size: 0.775rem;
+            }
+
+            .hero-text .description {
+                max-width: 56ch;
+                margin-bottom: 0.55rem;
+                font-size: 0.8125rem;
+                line-height: 1.45;
+            }
+
+            .btn {
+                min-height: 2.05rem;
+                padding: 0.35rem 0.75rem;
+                font-size: 0.8rem;
+            }
+
+            .hero-social-link {
+                width: 2.05rem;
+                height: 2.05rem;
+                font-size: 0.88rem;
+            }
+
+            .hero-social-link svg {
+                width: 1.32rem;
+            }
         }
 
         .section {
@@ -126,10 +326,10 @@
         }
         
         .section h2 {
-            font-size: clamp(1.9rem, 4vw, 2.5rem);
+            font-size: clamp(1.45rem, 2vw, 1.75rem);
             font-weight: 700;
             line-height: 1.2;
-            margin-bottom: 1.75rem;
+            margin-bottom: 1.35rem;
             color: #132a45;
             position: relative;
         }
@@ -137,23 +337,23 @@
         .section h2::after {
             content: '';
             position: absolute;
-            bottom: -10px;
+            bottom: -8px;
             left: 0;
-            width: 48px;
-            height: 3px;
+            width: 38px;
+            height: 2.5px;
             background: linear-gradient(90deg, #041E42, #0A2F5F);
             border-radius: 2px;
         }
         
         .section p {
-            font-size: 1.1rem;
+            font-size: 0.96875rem;
             color: #4a5568;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
+            margin-bottom: 1.15rem;
+            line-height: 1.68;
         }
 
         .section > p {
-            max-width: 76ch;
+            max-width: 84ch;
         }
 
         #about > p {
@@ -171,7 +371,13 @@
         }
 
         .home-intro {
-            margin-bottom: var(--site-section-space);
+            display: grid;
+            gap: 2.25rem;
+            margin-bottom: 0;
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
         }
 
         .home-intro .section,
@@ -180,18 +386,36 @@
         }
 
         @media (min-width: 1024px) {
+            .page-main {
+                padding-bottom: clamp(1.75rem, 3vw, 2.5rem);
+            }
+
             .page-main > .container {
                 padding-inline: calc(var(--site-gutter) + 3rem);
             }
 
             .home-intro {
-                display: grid;
                 grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+                grid-template-areas:
+                    "about opportunities"
+                    "news  opportunities";
                 align-items: start;
-                gap: clamp(2rem, 4vw, 3rem);
+                gap: clamp(2.25rem, 3.8vw, 3rem) clamp(2rem, 4vw, 3rem);
+            }
+
+            #about {
+                grid-area: about;
+            }
+
+            #news {
+                grid-area: news;
             }
 
             .home-intro .opportunities {
+                grid-area: opportunities;
+                align-self: start;
+                position: sticky;
+                top: calc(var(--site-sticky-offset, var(--site-nav-height, 4.5rem)) + clamp(1.75rem, 3.75vw, 3rem));
                 margin-top: 0;
             }
         }
@@ -273,16 +497,19 @@
         
         /* News Section */
         .news-section {
-            margin: 1.75rem 0;
+            margin: 1.25rem 0 0;
+            border: 1px solid #d6dee8;
+            border-radius: 14px;
+            background: #ffffff;
+            box-shadow: 0 2px 12px rgb(15 38 68 / 4%);
+            overflow: hidden;
         }
         
         .scrolling-news {
-            max-height: clamp(17.5rem, 45vh, 24rem);
+            max-height: clamp(19.5rem, 44vh, 25rem);
             overflow-y: auto;
-            border: 1px solid #d6dee8;
-            border-radius: 12px;
             background: #ffffff;
-            padding: 0.25rem clamp(0.75rem, 2vw, 1.5rem);
+            padding: 0.35rem clamp(0.85rem, 2vw, 1.5rem);
         }
         
         .scrolling-news::-webkit-scrollbar {
@@ -290,6 +517,7 @@
         }
         
         .scrolling-news::-webkit-scrollbar-track {
+            margin-block: 8px;
             background: rgba(4, 30, 66, 0.1);
             border-radius: 3px;
         }
@@ -307,10 +535,12 @@
         
         .news-item {
             display: grid;
-            grid-template-columns: minmax(8.75rem, 10rem) minmax(0, 1fr);
-            gap: 0.25rem 1rem;
-            padding: 0.85rem 0.5rem;
+            grid-template-columns: 7.5rem minmax(0, 1fr);
+            gap: 0.25rem 0.45rem;
+            padding: 0.72rem 0.5rem;
             border-bottom: 1px solid #e3e9f1;
+            font-size: 0.925rem;
+            line-height: 1.55;
             overflow-wrap: anywhere;
         }
         
@@ -325,6 +555,7 @@
         .news-date {
             font-weight: 600;
             color: #173957;
+            white-space: nowrap;
         }
         
         /* Research Areas */
@@ -455,26 +686,26 @@
         .opportunities {
             background: #e9eff6;
             color: #2b4056;
-            padding: clamp(1.25rem, 2.5vw, 2rem);
+            padding: clamp(1.25rem, 2.2vw, 1.75rem);
             border: 1px solid #d1ddec;
             border-radius: 14px;
-            margin: 2rem 0 0;
+            margin: 0;
         }
         
         .opportunities-title {
             color: #132a45;
-            font-size: clamp(1.375rem, 2.2vw, 1.65rem);
+            font-size: clamp(1.375rem, 2.2vw, 1.6rem);
             line-height: 1.25;
-            margin-bottom: 1rem;
+            margin-bottom: 0.9rem;
         }
         
         .opportunities ul {
-            margin: 1.25rem 0;
+            margin: 1rem 0;
             padding-inline-start: 1.2rem;
         }
         
         .opportunities li + li {
-            margin-top: 0.25rem;
+            margin-top: 0.22rem;
         }
         
         .opportunities a {
@@ -712,35 +943,71 @@
         }
         
         /* Responsive Design */
-        @media (min-width: 64rem) {
-            .profile-image {
-                width: min(22vw, 15rem);
-            }
-        }
-
         @media (max-width: 768px) {
             .hero-content {
                 grid-template-columns: minmax(0, 1fr);
                 text-align: center;
-                gap: clamp(1.25rem, 4vw, 2rem);
+                gap: 1rem;
+            }
+
+            .hero-text h1 {
+                font-size: clamp(1.55rem, 6vw, 1.95rem);
+            }
+
+            .hero-text .subtitle {
+                font-size: 0.925rem;
+                margin-inline: auto;
             }
             
             .hero-text .description {
+                font-size: 0.875rem;
                 margin-inline: auto;
             }
 
-            .hero-text .subtitle,
             .profile-image {
+                width: clamp(7.5rem, 28vw, 9.5rem);
                 margin-inline: auto;
+            }
+
+            .hero-meta {
+                justify-content: center;
+                font-size: 0.825rem;
             }
 
             .hero-buttons {
                 justify-content: center;
-                gap: 0.65rem;
+                gap: 0.55rem;
             }
-            
-            .profile-image {
-                width: clamp(9rem, 30vw, 11rem);
+
+            .hero-buttons__divider {
+                display: none;
+            }
+
+            .hero-socials {
+                justify-content: center;
+            }
+
+            .btn {
+                min-height: 2.35rem;
+                padding: 0.45rem 0.85rem;
+                font-size: 0.875rem;
+            }
+
+            .hero-social-link {
+                width: 2.35rem;
+                height: 2.35rem;
+                font-size: 0.98rem;
+            }
+
+            .hero-social-link svg {
+                width: 1.5rem;
+            }
+
+            .back-to-top {
+                right: 1rem;
+                bottom: 1rem;
+                width: 44px;
+                height: 44px;
             }
 
             .contact-content {
@@ -752,6 +1019,12 @@
             }
         }
 
+        @media (max-width: 640px) {
+            #about > p {
+                text-align: left;
+            }
+        }
+
         @media (max-width: 560px) {
             .news-item { grid-template-columns: minmax(0, 1fr); }
             .news-date { font-size: 0.875rem; }
@@ -760,7 +1033,7 @@
         /* Smooth scrolling */
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: calc(var(--site-nav-height) + 1rem);
+            scroll-padding-top: calc(var(--site-sticky-offset, var(--site-nav-height, 4.5rem)) + 1.25rem);
         }
         
     </style>
@@ -786,21 +1059,53 @@
 
     <!-- Hero Section -->
     <header class="hero page-header">
+        <div class="hero-backdrop" aria-hidden="true">
+            <picture>
+                <source media="(max-width: 768px)" srcset="images/research-interests/hero-home-mobile.webp" width="900" height="480">
+                <source media="(max-width: 1180px)" srcset="images/research-interests/hero-home-tablet.webp" width="1360" height="310">
+                <source media="(max-width: 1720px)" srcset="images/research-interests/hero-home-laptop.webp" width="1800" height="300">
+                <img src="images/research-interests/hero-home-banner.webp" width="2700" height="360" fetchpriority="high" alt="" class="hero-banner">
+            </picture>
+        </div>
         <div class="container">
             <div class="hero-content">
                 <div class="hero-image">
-                    <img src="images/croped_academic.png" width="633" height="633" alt="Dr. Wei-Hong Li" class="profile-image">
+                    <img src="images/profile.jpg" width="1024" height="1024" fetchpriority="high" alt="Dr. Wei-Hong Li" class="profile-image">
                 </div>
                 <div class="hero-text">
                     <h1>Dr. Wei-Hong Li</h1>
-                    <p class="subtitle">Assistant Professor | University of Bristol</p>
+                    <p class="subtitle">Assistant Professor · School of Computer Science, University of Bristol</p>
+                    <div class="hero-meta">
+                        <span><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:w.h.li.ed@outlook.com">w.h.li.ed@outlook.com</a></span>
+                        <span class="hero-meta__sep" aria-hidden="true">·</span>
+                        <span><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Bristol, United Kingdom</span>
+                    </div>
                     <p class="description">
                         Research in Physical AI, including <span class="keep-together">physical-aware</span> modeling, multimodal learning, Agentic AI, generative modeling, video understanding
                     </p>
                     <div class="hero-buttons">
                         <a href="research-interests.html" class="btn btn-primary">Explore Research</a>
                         <a href="#news" class="btn btn-outline">Latest News</a>
-                        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                        <span class="hero-buttons__divider" aria-hidden="true"></span>
+                        <div class="hero-socials" aria-label="Academic and social profiles">
+                            <a href="https://scholar.google.com/citations?user=xKKsIxcAAAAJ&amp;hl=zh-CN&amp;authuser=1" target="_blank" rel="noopener" class="hero-social-link" aria-label="Google Scholar" title="Google Scholar">
+                                <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://github.com/WeihongLi-ac" target="_blank" rel="noopener" class="hero-social-link" aria-label="GitHub" title="GitHub">
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://linkedin.com/in/wei-hong-li-91394a330" target="_blank" rel="noopener" class="hero-social-link" aria-label="LinkedIn" title="LinkedIn">
+                                <i class="fab fa-linkedin" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://twitter.com/WayHomeLi" target="_blank" rel="noopener" class="hero-social-link" aria-label="Twitter" title="Twitter">
+                                <i class="fab fa-twitter" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://xhslink.com/o/34qa5YMa7Bl" target="_blank" rel="noopener" class="hero-social-link" aria-label="Xiaohongshu (小红书)" title="小红书">
+                                <svg viewBox="0 0 100 33.0" aria-hidden="true" focusable="false">
+                                    <path fill-rule="evenodd" d="M41.1 0.8L44.8 2.2L45.2 3.0L40.7 10.5L43.1 10.5L44.9 8.0L45.9 8.0L48.5 9.8L48.2 11.0L42.7 17.2L42.7 17.7L44.0 17.7L47.3 17.2L47.6 20.3L47.3 21.3L45.9 21.6L37.6 22.7L35.5 22.7L35.2 22.1L34.6 18.6L36.8 17.7L39.3 14.8L35.2 14.7L34.6 10.9L38.0 7.1ZM14.8 1.1L19.4 1.2L19.1 29.6L17.9 31.0L16.6 31.6L12.4 31.6L10.0 31.6L9.4 31.0L8.6 27.2L9.3 26.9L14.1 27.4L14.7 26.8ZM80.7 1.1L84.8 1.2L85.1 6.4L93.0 6.4L92.7 5.5L90.3 4.4L90.6 3.1L92.3 1.4L93.6 1.4L96.3 2.8L99.2 5.1L97.2 8.3L95.8 7.8L95.0 8.1L94.5 13.1L94.8 15.2L98.6 15.3L98.1 23.2L97.2 26.8L95.8 28.5L94.4 29.1L88.6 28.7L87.8 25.7L88.2 24.7L92.7 24.9L93.4 24.3L93.9 19.5L92.5 19.1L84.8 19.5L84.8 32.1L80.4 32.1L80.3 19.5L68.7 19.0L68.7 15.3L69.3 15.0L80.3 14.9L80.0 10.2L71.5 10.5L71.2 6.4L80.0 6.4ZM49.1 2.8L64.2 2.8L64.8 3.4L64.8 6.6L64.2 7.2L58.8 6.9L58.4 7.5L58.4 26.2L58.8 26.9L65.3 26.6L65.7 30.7L47.9 31.0L47.4 30.7L47.3 28.5L36.1 30.7L35.2 29.8L34.6 26.7L35.0 26.0L40.9 25.5L46.6 24.1L47.6 24.4L47.6 26.5L48.5 26.9L54.3 26.5L54.3 7.3L48.8 6.9L48.5 3.4ZM7.0 8.0L10.5 8.9L11.1 10.2L8.9 18.5L6.6 23.5L4.7 26.1L4.2 26.3L1.2 24.4L0.8 23.1L4.4 16.8L6.1 11.6L6.4 8.7ZM25.6 8.0L26.9 8.4L28.5 11.7L33.0 23.1L32.3 24.7L29.6 26.1L28.9 26.3L28.3 25.4L26.0 18.1L22.4 10.5L23.1 9.1ZM85.2 10.2L84.8 10.6L84.8 14.9L89.8 15.0L90.6 11.3L90.3 10.3Z"></path>
+                                </svg>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -871,10 +1176,9 @@
                         <a class="opportunities-more" href="recruiting.html">Learn more about available positions →</a>
                     </p>
                 </section>
-            </div>
 
-            <!-- News Section -->
-            <section id="news" class="section" aria-labelledby="news-heading">
+                <!-- News Section -->
+                <section id="news" class="section" aria-labelledby="news-heading">
                 <h2 id="news-heading">Latest News</h2>
                 <div class="news-section">
                     <div class="scrolling-news" role="region" aria-labelledby="news-heading" tabindex="0">
@@ -1294,43 +1598,8 @@
                         </div>
                     </div>
                 </div>
-            </section>
-
-            <!-- Contact Section -->
-            <section id="contact" class="contact">
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <h3>Get in Touch</h3>
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <a href="mailto:w.h.li.ed@outlook.com">w.h.li.ed@outlook.com</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-university"></i>
-                            <span>School of Computer Science, University of Bristol</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Bristol, United Kingdom</span>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links">
-                        <a href="https://scholar.google.com/citations?user=xKKsIxcAAAAJ&hl=zh-CN&authuser=1" target="_blank" class="social-link" title="Google Scholar">
-                            <i class="fas fa-graduation-cap"></i>
-                        </a>
-                        <a href="https://github.com/WeihongLi-ac" target="_blank" class="social-link" title="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://linkedin.com/in/wei-hong-li-91394a330" target="_blank" class="social-link" title="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://twitter.com/WayHomeLi" target="_blank" class="social-link" title="Twitter">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                    </div>
-                </div>
-            </section>
+                </section>
+            </div>
         </div>
     </main>
 
@@ -1381,7 +1650,7 @@
                     backToTopBtn.style.pointerEvents = 'none';
                 }
             }
-        });
+        }, { passive: true });
         
     </script>
 

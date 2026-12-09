@@ -13,7 +13,7 @@
     <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="Fitness & Reading - Dr. Wei-Hong Li">
     <meta property="og:description" content="Personal fitness journey and reading experiences">
-    <meta property="og:image" content="images/croped_academic.png">
+    <meta property="og:image" content="images/profile.jpg">
     <meta property="og:url" content="https://WeihongLi-ac.github.io/fitness.html">
     <meta property="og:type" content="website">
     
@@ -21,7 +21,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Fitness & Reading - Dr. Wei-Hong Li">
     <meta name="twitter:description" content="Personal fitness journey and reading experiences">
-    <meta name="twitter:image" content="images/croped_academic.png">
+    <meta name="twitter:image" content="images/profile.jpg">
     
     <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -103,6 +103,9 @@
             font-style: italic;
         }
 
+        @media (max-width: 640px) {
+            .content-section p { text-align: left; }
+        }
         @media (max-width: 520px) {
             .intro-story { grid-template-columns: minmax(0, 1fr); }
             .intro-story .content-image { width: min(100%, 13rem); }
@@ -138,6 +141,14 @@
 
     <!-- Header -->
     <header class="page-header">
+        <div class="hero-backdrop" aria-hidden="true">
+            <picture>
+                <source media="(max-width: 768px)" srcset="images/research-interests/hero-fitness-mobile.webp" width="900" height="480">
+                <source media="(max-width: 1180px)" srcset="images/research-interests/hero-fitness-tablet.webp" width="1360" height="310">
+                <source media="(max-width: 1720px)" srcset="images/research-interests/hero-fitness-laptop.webp" width="1800" height="300">
+                <img src="images/research-interests/hero-fitness-banner.webp" width="2700" height="360" fetchpriority="high" alt="" class="hero-banner">
+            </picture>
+        </div>
         <div class="container">
             <h1>Fitness &amp; Reading</h1>
             <p>Personal journey in physical and intellectual development</p>
@@ -207,7 +218,7 @@
                     <h2><i class="fas fa-brain" aria-hidden="true"></i> Mindset Transformation</h2>
 
                     <div class="image-container">
-                        <img src="images/croped_academic.png" alt="Current fitness level" class="content-image" width="633" height="633" loading="lazy" decoding="async">
+                        <img src="images/profile.jpg" alt="Dr. Wei-Hong Li" class="content-image" width="1024" height="1024" loading="lazy" decoding="async">
                     </div>
 
                     <p>Instead of treating workout as a task, I changed to form it as a habit following my brother's suggestions. From then on, I went to the gym regularly (4-5 times a week) and trained systematically.</p>

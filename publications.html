@@ -44,10 +44,6 @@
             max-width: calc(var(--site-header-width) + var(--site-gutter) + var(--site-gutter));
         }
 
-        .page-header p {
-            max-width: none;
-        }
-        
         .publications-section h2 {
             margin-bottom: clamp(1.125rem, 2.4vw, 1.75rem);
             font-size: clamp(1.5rem, 3vw, 2.125rem);
@@ -233,6 +229,14 @@
 
     <!-- Header -->
     <header class="page-header">
+        <div class="hero-backdrop" aria-hidden="true">
+            <picture>
+                <source media="(max-width: 768px)" srcset="images/research-interests/hero-publications-mobile.webp" width="900" height="480">
+                <source media="(max-width: 1180px)" srcset="images/research-interests/hero-publications-tablet.webp" width="1360" height="310">
+                <source media="(max-width: 1720px)" srcset="images/research-interests/hero-publications-laptop.webp" width="1800" height="300">
+                <img src="images/research-interests/hero-publications-banner.webp" width="2700" height="360" fetchpriority="high" alt="" class="hero-banner">
+            </picture>
+        </div>
         <div class="container">
             <h1>Publications</h1>
             <p>

@@ -11,7 +11,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="site-nav.css">
     <link rel="stylesheet" href="site-layout.css">
-    <link rel="stylesheet" href="research-hero.css">
     <script src="site-nav.js" defer></script>
     <style>
         *, *::before, *::after { box-sizing: border-box; }
@@ -23,7 +22,7 @@
             --accent: #254cae;
         }
 
-        html { scroll-behavior: smooth; scroll-padding-top: calc(var(--site-nav-height, 4.5rem) + 1.5rem); }
+        html { scroll-behavior: smooth; scroll-padding-top: calc(var(--site-sticky-offset, var(--site-nav-height, 4.5rem)) + 1.25rem); }
         body {
             margin: 0;
             color: var(--ink);
@@ -48,9 +47,9 @@
         .skip-link:focus { transform: none; }
 
         .hero-focus {
-            margin-bottom: 1.1rem;
+            margin-bottom: 0.35rem;
             color: #62d0e2;
-            font-size: clamp(1.35rem, 2.35vw, 2rem);
+            font-size: clamp(1rem, 1.45vw, 1.45rem);
             font-weight: 650;
             letter-spacing: -0.02em;
             line-height: 1.2;
@@ -58,27 +57,20 @@
         .hero-cta {
             display: inline-flex;
             align-items: center;
-            min-height: 2.75rem;
-            margin-top: 1rem;
+            min-height: 1.85rem;
+            margin-top: 0.35rem;
             color: #eaf8fa;
-            font-size: 0.9375rem;
+            font-size: clamp(0.8125rem, 0.9vw, 0.9375rem);
             font-weight: 600;
             text-decoration-color: #74bdc9;
         }
         .hero-cta:hover { text-decoration-color: currentColor; }
-        .research-hero :focus-visible { outline-color: #6ed4e5; }
+        .page-header :focus-visible { outline-color: #6ed4e5; }
 
         @media (min-width: 64rem) {
             .page-main.container {
                 padding-inline: calc(var(--site-gutter) + 3rem);
             }
-
-            .hero-focus {
-                margin-bottom: 0.65rem;
-                font-size: clamp(1.25rem, 2.1vw, 1.75rem);
-            }
-
-            .hero-cta { margin-top: 0.55rem; }
         }
 
         .research-intro {
@@ -238,17 +230,20 @@
     </nav>
 
     <main id="main-content" tabindex="-1">
-        <header class="research-hero">
-            <div class="research-hero__layout">
-                <div class="research-hero__copy">
-                    <h1>Research Interests</h1>
-                    <p class="hero-focus">Physical AI</p>
-                    <p class="research-hero__description">I study how models understand and predict changes in the physical world through 3D vision, multimodal learning and generative modeling.</p>
-                    <a class="button hero-cta" href="#research-heading">Explore research areas</a>
-                </div>
-                <figure class="research-hero__art">
-                    <img src="images/research-interests/physical-ai-wide-table.webp" width="2172" height="724" fetchpriority="high" alt="Two people and a humanoid robot set a dining table together. The robot steadies a plate as one person brings food and the other arranges a napkin and fork.">
-                </figure>
+        <header class="page-header">
+            <div class="hero-backdrop" aria-hidden="true">
+                <picture>
+                    <source media="(max-width: 768px)" srcset="images/research-interests/hero-interests-mobile.webp" width="900" height="480">
+                    <source media="(max-width: 1180px)" srcset="images/research-interests/hero-interests-tablet.webp" width="1360" height="310">
+                    <source media="(max-width: 1720px)" srcset="images/research-interests/hero-interests-laptop.webp" width="1800" height="300">
+                    <img src="images/research-interests/hero-interests-banner.webp" width="2700" height="360" fetchpriority="high" alt="" class="hero-banner">
+                </picture>
+            </div>
+            <div class="container">
+                <h1>Research Interests</h1>
+                <p class="hero-focus">Physical AI</p>
+                <p>I study how models understand and predict changes in the physical world through 3D vision, multimodal learning and generative modeling.</p>
+                <div><a class="hero-cta" href="#research-heading">Explore research areas ↓</a></div>
             </div>
         </header>
 

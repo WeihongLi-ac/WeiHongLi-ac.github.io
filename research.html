@@ -12,7 +12,6 @@
     
     <link rel="stylesheet" href="site-nav.css">
     <link rel="stylesheet" href="site-layout.css">
-    <link rel="stylesheet" href="research-hero.css">
     <script src="site-nav.js" defer></script>
     <style>
         * {
@@ -127,10 +126,17 @@
             }
         }
 
-        @media (max-width: 700px) {
+        @media (max-width: 768px) {
             .project-item {
                 grid-template-columns: minmax(0, 1fr);
                 gap: 1rem;
+            }
+
+            .back-to-top {
+                right: 1rem;
+                bottom: 1rem;
+                width: 44px;
+                height: 44px;
             }
         }
 
@@ -184,18 +190,21 @@
     </nav>
 
     <!-- Header -->
-    <header class="research-hero">
-        <div class="research-hero__layout">
-            <div class="research-hero__copy">
-                <h1>Research Projects</h1>
-                <p class="research-hero__description">
-                    Showcase of my research projects in computer vision and machine learning,
-                    featuring key publications and their contributions to the field.
-                </p>
-            </div>
-            <figure class="research-hero__art">
-                <img src="images/research-interests/physical-ai-wide-table.webp" width="2172" height="724" fetchpriority="high" alt="Two people and a humanoid robot set a dining table together. The robot steadies a plate as one person brings food and the other arranges a napkin and fork.">
-            </figure>
+    <header class="page-header">
+        <div class="hero-backdrop" aria-hidden="true">
+            <picture>
+                <source media="(max-width: 768px)" srcset="images/research-interests/hero-research-mobile.webp" width="900" height="480">
+                <source media="(max-width: 1180px)" srcset="images/research-interests/hero-research-tablet.webp" width="1360" height="310">
+                <source media="(max-width: 1720px)" srcset="images/research-interests/hero-research-laptop.webp" width="1800" height="300">
+                <img src="images/research-interests/hero-research-banner.webp" width="2700" height="360" fetchpriority="high" alt="" class="hero-banner">
+            </picture>
+        </div>
+        <div class="container">
+            <h1>Research Projects</h1>
+            <p>
+                Showcase of my research projects in computer vision and machine learning,
+                featuring key publications and their contributions to the field.
+            </p>
         </div>
     </header>
 

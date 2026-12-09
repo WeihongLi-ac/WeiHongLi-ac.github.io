@@ -5,6 +5,8 @@
 
 .research-hero__layout {
     --research-hero-inset: max(var(--site-gutter), calc((100% - var(--site-header-width)) / 2));
+    position: relative;
+    z-index: 1;
     display: grid;
     grid-template-columns: var(--research-hero-inset) minmax(0, 1fr) var(--research-hero-inset);
 }
