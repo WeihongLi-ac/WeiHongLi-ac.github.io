@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html lang="en" class="SYSU"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+​    
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+    <meta name="description" content="">
+    <meta name="author" content="">
+    
+    <title>Learning-to-Rank</title>
+    
+    <!-- Bootstrap core CSS -->
+    <link href="./Basic/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- IE10 viewport hack for Surface/desktop Windows 8 bug -->
+    <link href="./Basic/ie10-viewport-bug-workaround.css" rel="stylesheet">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="./Basic/font-awesome.min.css">
+    
+    <!-- Custom styles for this template -->
+    <link href="./Basic/starter-template.css" rel="stylesheet">
+    <!-- My own style -->
+    <link href="./Basic/project_style.css" rel="stylesheet">
+    
+    <!-- Fonts -->
+    <link href="./Basic/css" rel="stylesheet" type="text/css">
+    <!-- Just for debugging purposes. Don't actually copy these 2 lines! -->
+    <!--[if lt IE 9]><script src="../../assets/js/ie8-responsive-file-warning.js"></script><![endif]-->
+    <script async="" src="./Basic/analytics.js"></script><script src="./Basic/ie-emulation-modes-warning.js"></script>
+    <!-- Google analytics snippet -->
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+    
+      ga('create', 'UA-96369953-1', 'auto');
+      ga('send', 'pageview');
+    </script>
+
+<!--     <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+    
+      ga('create', 'UA-96369953-3', 'auto');
+      ga('send', 'pageview');
+    </script> -->
+
+  </head>
+
+  <body data-gr-c-s-loaded="true">
+
+    <div class="container">
+      <div class="row">
+        <div><h1>Learning to Detect Important People in Unlabelled Images for <br>Semi-supervised Important People Detection</h1></div>
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <div><p class="lead"> <a href="https://harlanhong.github.io">Fa-Ting Hong</a><sup>1*</sup>, <a href="../../index.html">Wei-Hong Li</a><sup>2*</sup>, <a href="http://www.isee-ai.cn/~zhwshi/index.html">Wei-Shi Zheng</a><sup>1&#9993</sup></p></div>
+        <div><p class="university"><sup>1</sup>Sun Yat-Sen University, <sup>2</sup>University of Edinburgh</p></div>
+        <div><p class="contacts">hongft3@mail2.sysu.edu.cn, w.h.li@ed.ac.uk, zhwshi@mail.sysu.edu.cn</p></div>
+        <div><p class="abstract text-left"><small>* Equal contribution.</small></p></div>
+        <div><p class="abstract text-left"><small>&#9993 Corresponding author.</small></p></div>
+        &nbsp;
+    	<div><img class="img-responsive center-block" alt="pipeline picture" src="./Basic/FrameworkDetail.pdf" style="width:95%"></div>
+        &nbsp;     
+        <div><p class="abstract text-left">
+          Important people detection is to automatically detect the individuals who play the most important roles in a social event image, which requires the designed model to understand a high-level pattern. However, existing methods rely heavily on supervised learning using large quantities of annotated image samples, which are more costly to collect for important people detection than for individual entity recognition (e.g., object recognition). To overcome this problem, we propose learning important people detection on partially annotated images. Our approach iteratively learns to assign pseudo-labels to individuals in un-annotated images and learns to update the important people detection model based on data with both labels and pseudo-labels. To alleviate the pseudo-labelling imbalance problem, we introduce a ranking strategy for pseudo-label estimation, and also introduce two weighting strategies: one for weighting the confidence that individuals are important people to strengthen the learning on important people and the other for neglecting noisy unlabelled images (i.e., images without any important people). We have collected two large-scale datasets for evaluation. The extensive experimental results clearly confirm the efficacy of our method attained by leveraging unlabelled images for improving the performance of important people detection.
+        </p>
+        </div>  
+        &nbsp; 
+      
+      <div>
+      &nbsp;
+      </div>
+    
+        <div>
+          <p class="pointers" style="text-align:left">▸ <a href="https://arxiv.org/abs/2004.07568">Paper</a> <small>[<a href="https://openaccess.thecvf.com/content_CVPR_2020/supplemental/Hong_Learning_to_Detect_CVPR_2020_supplemental.pdf">Supplementary Material</a>]</small> <small>[<a href="./Basic/1842-poster.pdf">Poster</a>]</small> <small>[<a href="./Basic/Learning-to-Rank.bib.txt">bibtex</a>] </small></p> 
+        </div>
+<!--         <div id="paper">
+          <p class="pointers" style="text-align:left">&#9656 <a href="./stuff/poster_staple.pdf">Poster <i class="fa fa-file-pdf-o"></i> </a></p> 
+        </div>   -->     
+        &nbsp;
+        <div>
+          <p class="pointers" style="text-align:left">▸ <a href="https://github.com/harlanhong/CVPR2020-Semi-Point"> Code </a></p>
+        </div>
+        &nbsp; 
+        <div>
+          <p class="pointers" style="text-align:left">▸ Extended-MS (EMS) Dataset <small>[<a href="https://mail2sysueducn-my.sharepoint.com/:u:/g/personal/hongft3_mail2_sysu_edu_cn/ETuCvaHTmgVHoJ0CscBZV7oBJN_29czRgcDDy8cwJS3HMQ?e=jzJcvb">download</a>]</small> <small>(<I> The EMS Dataset is for academic use only. By downloading the dataset, you guarantee that you will use this dataset for academic work only.</I>)</small> </p>
+        </div>
+        &nbsp; 
+        <div>
+          <p class="pointers" style="text-align:left">▸ Extended-NCAA (ENCAA) Dataset <small>[<a href="https://mail2sysueducn-my.sharepoint.com/:u:/g/personal/hongft3_mail2_sysu_edu_cn/EUyT_9kkfQtHgUBrVXHgnXUBFqsb7Zs5D61ewJ4E90jceQ?e=c1XQBN">download</a>]</small> <small>(<I> The ENCAA Dataset is for academic use only. By downloading the dataset, you guarantee that you will use this dataset for academic work only.</I>)</small> </p>
+        </div>
+      <div>
+      &nbsp;
+      </div>
+      <div>
+      &nbsp;
+      </div>
+      <div>
+          <p class="abstract text-left"> <I> Personally, I am quite fond of both the semi-supervised learning and important people detection topics (and some extension of both). If you are interested in both topics or you have any ideas, please feel free to discuss with me (Wei-Hong).</I></p>
+        </div>
+      &nbsp;
+        &nbsp;        
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+      <div>
+      &nbsp;
+      </div>
+      <div>
+      &nbsp;
+      </div>
+      <div>
+      &nbsp;
+      </div>
+      <div>
+      &nbsp;
+      </div>
+      <div>
+      &nbsp;
+      </div>
+      <div>
+      &nbsp;
+      </div>
+      <div>
+      &nbsp;
+      </div>
+<!--           <p class="pointers" style="text-align:left">&#9656 <a href="./stuff/Staple_website_results.zip">Results (coming soon) <i class="fa fa-file-zip-o"> </i></a><small></p>
+ -->    </div>
+
+
+<!-- <span id="buffer-extension-hover-button" style="display: none;position: absolute;z-index: 8675309;width: 100px;height: 25px;background-image: url(chrome-extension://noojglkidnpfjbincgijbaiedldjfbhh/data/shared/img/buffer-hover-icon@1x.png);background-size: 100px 25px;opacity: 0.9;cursor: pointer;"></span></body></html> -->
+</small></small></body></html>

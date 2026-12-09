@@ -44,6 +44,10 @@
             max-width: calc(var(--site-header-width) + var(--site-gutter) + var(--site-gutter));
         }
 
+        .publications-section + .publications-section {
+            margin-top: clamp(2.25rem, 4vw, 3.25rem);
+        }
+
         .publications-section h2 {
             margin-bottom: clamp(1.125rem, 2.4vw, 1.75rem);
             font-size: clamp(1.5rem, 3vw, 2.125rem);
@@ -255,9 +259,28 @@
                 </a>
             </div>
 
+            <!-- Preprints -->
+            <section class="publications-section" aria-labelledby="preprints-heading">
+                <h2 id="preprints-heading">Preprints</h2>
+                <section class="publication-year">
+                    <h3>2026</h3>
+                    <div class="publication-list">
+                        <div class="publication-item">
+                            <div class="title">Rotate to Merge: Uncovering and Resolving Subspace Conflicts in Model Merging</div>
+                            <div class="authors">Xiaorui Zhao, Jian-Fang Hu 📧, <strong>Wei-Hong Li</strong> 📧</div>
+                            <div class="venue"><span class="highlight">arXiv Preprint</span> · Dec 2026</div>
+                            <div class="links">
+                                <a href="https://arxiv.org/abs/2612.13282">arXiv</a> •
+                                <a href="https://github.com/WeihongLi-ac/R2M">Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+
             <!-- Publications List -->
-            <section class="publications-section">
-                <h2>Recent Publications</h2>
+            <section class="publications-section" aria-labelledby="publications-heading">
+                <h2 id="publications-heading">Publications</h2>
                 <section class="publication-year">
                     <h3>2027</h3>
                     <div class="publication-list">
@@ -266,8 +289,9 @@
                             <div class="authors">Masashi Hatano, Saptarshi Sinha, Jacob Chalk, <strong>Wei-Hong Li</strong>, Hideo Saito, Dima Damen</div>
                             <div class="venue">3DV</div>
                             <div class="links">
+                                <a href="https://masashi-hatano.github.io/prime-and-reach/">Project Page</a> •
                                 <a href="https://arxiv.org/abs/2512.16456">arXiv</a> •
-                                <a href="https://masashi-hatano.github.io/prime-and-reach/">Project Page</a>
+                                <a href="https://github.com/masashi-hatano/prime-and-reach">Code</a>
                             </div>
                         </div>
                     </div>
@@ -281,6 +305,8 @@
                             <div class="authors">Xiaoye Wang, Chen Tang, Xiangyu Yue, <strong>Wei-Hong Li</strong> 📧</div>
                             <div class="venue"><span class="highlight">CVPR 2026</span></div>
                             <div class="links">
+                                <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_3D-Aware_Multi-Task_Learning_with_Cross-View_Correlations_for_Dense_Scene_Understanding_CVPR_2026_paper.pdf">CVF</a> •
+                                <a href="https://openaccess.thecvf.com/content/CVPR2026/supplemental/Wang_3D-Aware_Multi-Task_Learning_CVPR_2026_supplemental.pdf">Supp</a> •
                                 <a href="https://arxiv.org/abs/2511.20646">arXiv</a> •
                                 <a href="https://github.com/WeihongLi-ac/CrossView3DMTL">Code</a>
                             </div>
@@ -296,7 +322,10 @@
                             <div class="authors">Yilei Jiang, <strong>Wei-Hong Li</strong> 📧, Yiyuan Zhang, Minghong Cai, Xiangyu Yue 📧</div>
                             <div class="venue"><span class="highlight">ICCV 2025</span></div>
                             <div class="links">
-                                <a href="https://www.arxiv.org/abs/2412.18810">arXiv</a>
+                                <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Jiang_FairGen_Enhancing_Fairness_in_Text-to-Image_Diffusion_Models_via_Self-Discovering_Latent_ICCV_2025_paper.pdf">CVF</a> •
+                                <a href="https://openaccess.thecvf.com/content/ICCV2025/supplemental/Jiang_FairGen_Enhancing_Fairness_ICCV_2025_supplemental.pdf">Supp</a> •
+                                <a href="https://arxiv.org/abs/2412.18810">arXiv</a> •
+                                <a href="https://github.com/leigest519/FairGen">Code</a>
                             </div>
                         </div>
 
@@ -305,6 +334,8 @@
                             <div class="authors">Chen Tang, Xinzhu Ma, Encheng Su, Xiufeng Song, Xiaohong Liu, <strong>Wei-Hong Li</strong>, Lei Bai, Wanli Ouyang, Xiangyu Yue</div>
                             <div class="venue"><span class="highlight">CVPR 2025</span></div>
                             <div class="links">
+                                <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Tang_UniSTD_Towards_Unified_Spatio-Temporal_Learning_across_Diverse_Disciplines_CVPR_2025_paper.pdf">CVF</a> •
+                                <a href="https://openaccess.thecvf.com/content/CVPR2025/supplemental/Tang_UniSTD_Towards_Unified_CVPR_2025_supplemental.pdf">Supp</a> •
                                 <a href="https://arxiv.org/abs/2503.20748">arXiv</a> •
                                 <a href="https://github.com/1hunters/UniSTD">Code</a>
                             </div>
@@ -321,6 +352,8 @@
                             <div class="authors">Lingxiao Li, Kaixiong Gong, <strong>Wei-Hong Li</strong> 📧, Xili Dai, Tao Chen, Xiaojun Yuan, Xiangyu Yue 📧</div>
                             <div class="venue"><span class="highlight">NeurIPS 2024</span></div>
                             <div class="links">
+                                <a href="https://lingxiao-li.github.io/bifrost.github.io/">Project Page</a> •
+                                <a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/ea011cd13bcdf7ca38506c844dccfee8-Paper-Conference.pdf">NeurIPS</a> •
                                 <a href="https://arxiv.org/pdf/2410.19079">arXiv</a> •
                                 <a href="https://github.com/lingxiao-li/Bifrost">Code</a>
                             </div>
@@ -347,8 +380,8 @@
                             <div class="authors"><strong>Wei-Hong Li</strong> 📧, Xialei Liu, Hakan Bilen</div>
                             <div class="venue"><span class="highlight">IJCV 2023</span></div>
                             <div class="links">
-                                <a href="https://arxiv.org/pdf/2204.02744.pdf">arXiv</a> •
                                 <a href="https://link.springer.com/article/10.1007/s11263-023-01931-6">Springer</a> •
+                                <a href="https://arxiv.org/pdf/2204.02744.pdf">arXiv</a> •
                                 <a href="https://github.com/VICO-UoE/UniversalRepresentations">Code</a>
                             </div>
                         </div>
@@ -368,6 +401,7 @@
                             <div class="links">
                                 <a href="https://groups.inf.ed.ac.uk/vico/research/MTPSL/">Project Page</a> •
                                 <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Li_Learning_Multiple_Dense_Prediction_Tasks_From_Partially_Annotated_Data_CVPR_2022_paper.pdf">CVF</a> •
+                                <a href="https://openaccess.thecvf.com/content/CVPR2022/supplemental/Li_Learning_Multiple_Dense_CVPR_2022_supplemental.pdf">Supp</a> •
                                 <a href="https://arxiv.org/pdf/2111.14893.pdf">arXiv</a> •
                                 <a href="https://github.com/VICO-UoE/MTPSL">Code</a>
                             </div>
@@ -380,6 +414,7 @@
                             <div class="links">
                                 <a href="https://groups.inf.ed.ac.uk/vico/research/TSA/">Project Page</a> •
                                 <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Li_Cross-Domain_Few-Shot_Learning_With_Task-Specific_Adapters_CVPR_2022_paper.pdf">CVF</a> •
+                                <a href="https://openaccess.thecvf.com/content/CVPR2022/supplemental/Li_Cross-Domain_Few-Shot_Learning_CVPR_2022_supplemental.pdf">Supp</a> •
                                 <a href="https://arxiv.org/pdf/2107.00358.pdf">arXiv</a> •
                                 <a href="https://github.com/VICO-UoE/URL">Code</a>
                             </div>
@@ -390,7 +425,8 @@
                             <div class="authors">Yu-Kun Qiu, Fa-Ting Hong, <strong>Wei-Hong Li</strong>, Wei-Shi Zheng</div>
                             <div class="venue">TMM 2022</div>
                             <div class="links">
-                                <a href="https://ieeexplore.ieee.org/document/9907874">IEEE</a>
+                                <a href="https://ieeexplore.ieee.org/document/9907874">IEEE</a> •
+                                <a href="https://github.com/YorkQiu/PeopleRelationNetwork">Code</a>
                             </div>
                         </div>
 
@@ -418,6 +454,7 @@
                             <div class="links">
                                 <a href="https://groups.inf.ed.ac.uk/vico/research/URL/">Project Page</a> •
                                 <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Li_Universal_Representation_Learning_From_Multiple_Domains_for_Few-Shot_Classification_ICCV_2021_paper.pdf">CVF</a> •
+                                <a href="https://openaccess.thecvf.com/content/ICCV2021/supplemental/Li_Universal_Representation_Learning_ICCV_2021_supplemental.pdf">Supp</a> •
                                 <a href="https://arxiv.org/pdf/2103.13841.pdf">arXiv</a> •
                                 <a href="https://github.com/VICO-UoE/URL">Code</a>
                             </div>
@@ -433,7 +470,11 @@
                             <div class="authors">Fa-Ting Hong, <strong>Wei-Hong Li</strong>, Wei-Shi Zheng</div>
                             <div class="venue"><span class="highlight">CVPR 2020</span></div>
                             <div class="links">
-                                <a href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Hong_Learning_to_Detect_Important_People_in_Unlabelled_Images_for_Semi-Supervised_CVPR_2020_paper.pdf">CVF</a>
+                                <a href="Research/Learning-to-Rank/Learning-to-Rank.htm">Project Page</a> •
+                                <a href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Hong_Learning_to_Detect_Important_People_in_Unlabelled_Images_for_Semi-Supervised_CVPR_2020_paper.pdf">CVF</a> •
+                                <a href="https://openaccess.thecvf.com/content_CVPR_2020/supplemental/Hong_Learning_to_Detect_CVPR_2020_supplemental.pdf">Supp</a> •
+                                <a href="https://arxiv.org/abs/2004.07568">arXiv</a> •
+                                <a href="https://github.com/harlanhong/CVPR2020-Semi-Point">Code</a>
                             </div>
                         </div>
 
@@ -442,7 +483,7 @@
                             <div class="authors"><strong>Wei-Hong Li</strong>, Hakan Bilen</div>
                             <div class="venue">ECCV Workshop 2020</div>
                             <div class="links">
-                                <a href="https://WeihongLi-ac.github.io/Research/KD-MTL/KD-MTL.htm">Project Page</a> •
+                                <a href="Research/KD-MTL/KD-MTL.htm">Project Page</a> •
                                 <a href="https://arxiv.org/pdf/2007.06889.pdf">arXiv</a> •
                                 <a href="https://github.com/VICO-UoE/KD4MTL">Code</a>
                             </div>
@@ -458,7 +499,11 @@
                             <div class="authors"><strong>Wei-Hong Li</strong>, Fa-Ting Hong, Wei-Shi Zheng</div>
                             <div class="venue"><span class="highlight">CVPR 2019</span></div>
                             <div class="links">
-                                <a href="https://openaccess.thecvf.com/content_CVPR_2019/papers/Li_Learning_to_Learn_Relation_for_Important_People_Detection_in_Still_CVPR_2019_paper.pdf">CVF</a>
+                                <a href="Research/POINT/POINT.htm">Project Page</a> •
+                                <a href="https://openaccess.thecvf.com/content_CVPR_2019/papers/Li_Learning_to_Learn_Relation_for_Important_People_Detection_in_Still_CVPR_2019_paper.pdf">CVF</a> •
+                                <a href="https://openaccess.thecvf.com/content_CVPR_2019/supplemental/Li_Learning_to_Learn_CVPR_2019_supplemental.pdf">Supp</a> •
+                                <a href="https://arxiv.org/abs/1904.03632">arXiv</a> •
+                                <a href="https://github.com/harlanhong/POINT">Code</a>
                             </div>
                         </div>
                     </div>
@@ -484,7 +529,7 @@
                             <div class="authors">Yuting Mai, <strong>Wei-Hong Li</strong>, Yongyi Tang, Xixi Bi, Wei-Shi Zheng</div>
                             <div class="venue">IJCNN 2016</div>
                             <div class="links">
-                                <a href="https://WeihongLi-ac.github.io/papers/Sketch_Metric_Learning.pdf">PDF</a>
+                                <a href="papers/Sketch_Metric_Learning.pdf">PDF</a>
                             </div>
                         </div>
                     </div>

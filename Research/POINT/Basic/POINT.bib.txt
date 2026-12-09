@@ -1,0 +1,7 @@
+@inproceedings{li2019learning,
+  title={Learning to Learn Relation for Important People Detection in Still Images},
+  author={Li, Wei-Hong and Hong, Fa-Ting and Zheng, Wei-Shi},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={5003--5012},
+  year={2019}
+}

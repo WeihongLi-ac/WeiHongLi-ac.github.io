@@ -68,6 +68,11 @@
             padding: clamp(0.375rem, 1vw, 0.75rem);
         }
 
+        .project-image img.project-demo-bleed {
+            padding: 0;
+            object-fit: cover;
+        }
+
         .project-image video {
             background: #0f2644;
         }
@@ -222,6 +227,18 @@
                 <h2 id="featured-projects-title">Featured Research Projects</h2>
                 
                 <div class="project-showcase">
+                    <div class="project-item">
+                        <div class="project-image">
+                            <img class="project-demo-bleed" src="images/research-projects/r2m-scientific.webp?v=3" width="960" height="540" decoding="async" alt="Rotate to Merge (R2M): orthogonal singular subspace rotation resolving cross-task conflicts and improving 8-task LLaVA merged performance over RobustMerge">
+                        </div>
+                        <div class="project-content">
+                            <h3><a href="https://arxiv.org/abs/2612.13282">Rotate to Merge: Uncovering and Resolving Subspace Conflicts in Model Merging</a></h3>
+                            <p class="project-authors">Xiaorui Zhao, Jian-Fang Hu 📧, Wei-Hong Li 📧</p>
+                            <p class="project-venue">arXiv Preprint · Dec 2026</p>
+                            <p class="project-description">A model merging framework that resolves subspace conflicts across task vectors via orthogonal singular-vector rotations and energy-aware aggregation.</p>
+                        </div>
+                    </div>
+
                     <div class="project-item">
                         <div class="project-image">
                             <video autoplay muted playsinline controls preload="metadata" aria-label="GazePrime Framework">
