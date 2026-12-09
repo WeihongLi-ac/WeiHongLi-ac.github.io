@@ -397,10 +397,12 @@
             .home-intro {
                 grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
                 grid-template-areas:
-                    "about opportunities"
-                    "news  opportunities";
+                    "about   opportunities"
+                    "news    opportunities"
+                    "service opportunities"
+                    "awards  opportunities";
                 align-items: start;
-                gap: clamp(2.25rem, 3.8vw, 3rem) clamp(2rem, 4vw, 3rem);
+                gap: clamp(2rem, 3.2vw, 2.6rem) clamp(2rem, 4vw, 3rem);
             }
 
             #about {
@@ -411,12 +413,62 @@
                 grid-area: news;
             }
 
+            #service {
+                grid-area: service;
+            }
+
+            #awards {
+                grid-area: awards;
+            }
+
             .home-intro .opportunities {
                 grid-area: opportunities;
                 align-self: start;
                 position: sticky;
                 top: calc(var(--site-sticky-offset, var(--site-nav-height, 4.5rem)) + clamp(1.75rem, 3.75vw, 3rem));
                 margin-top: 0;
+            }
+        }
+
+        /* Academic Service & Selected Awards */
+        .academic-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            border-top: 1px solid #e3e9f1;
+        }
+
+        .academic-list li {
+            display: grid;
+            grid-template-columns: 11.25rem minmax(0, 1fr);
+            gap: 0.25rem 0.75rem;
+            padding: 0.65rem 0.15rem;
+            border-bottom: 1px solid #e3e9f1;
+            color: #4a5568;
+            font-size: 0.9375rem;
+            line-height: 1.58;
+        }
+
+        .academic-list--awards li {
+            grid-template-columns: 5.75rem minmax(0, 1fr);
+        }
+
+        .academic-list__label {
+            color: #132a45;
+            font-weight: 600;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .academic-list strong {
+            color: #132a45;
+            font-weight: 600;
+        }
+
+        @media (max-width: 560px) {
+            .academic-list li,
+            .academic-list--awards li {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 0.12rem;
             }
         }
         
@@ -1602,6 +1654,76 @@
                         </div>
                     </div>
                 </div>
+                </section>
+
+                <!-- Academic Service Section -->
+                <section id="service" class="section" aria-labelledby="service-heading">
+                    <h2 id="service-heading">Academic Service</h2>
+                    <ul class="academic-list">
+                        <li>
+                            <span class="academic-list__label">Area Chair</span>
+                            <span>ICML 2027, ICLR 2026 &amp; 2027, NeurIPS 2026</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">Senior Area Chair</span>
+                            <span>ICME 2026, PRCV 2025</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">Workshop Organizer</span>
+                            <span>Primary Organizer of <a href="https://uniworld-ai.github.io" target="_blank" rel="noopener">UniWorld Workshop</a> (ECCV 2026, ICLR 2027) and <a href="https://sites.google.com/view/universalrepresentations" target="_blank" rel="noopener">Universal Representations for Computer Vision (URCV) Workshop</a> (BMVC 2022)</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">Seminar Organizer</span>
+                            <span>MaVi Seminar Series, University of Bristol (2025–present)</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">Journal Reviewer</span>
+                            <span>TPAMI, TMM, Machine Learning, TCSVT, Information Fusion</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">Conference Reviewer</span>
+                            <span>CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Selected Awards Section -->
+                <section id="awards" class="section" aria-labelledby="awards-heading">
+                    <h2 id="awards-heading">Selected Awards</h2>
+                    <ul class="academic-list academic-list--awards">
+                        <li>
+                            <span class="academic-list__label">2026</span>
+                            <span><strong><a href="https://cordis.europa.eu/project/id/101298706" target="_blank" rel="noopener">Horizon Europe Research Grant (WeHear)</a></strong> (Co-Investigator), European Union</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">2026</span>
+                            <span><strong><a href="https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/" target="_blank" rel="noopener">NVIDIA Academic Grant</a></strong> (Principal Investigator)</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">2023, 2024</span>
+                            <span><strong><a href="https://neurips.cc/Conferences/2024/ProgramCommittee" target="_blank" rel="noopener">Top Reviewer Award</a></strong>, NeurIPS</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">2022</span>
+                            <span><strong><a href="https://www.bmva.org/bursaries/sullivan-prize.html" target="_blank" rel="noopener">BMVA Sullivan Doctoral Thesis Prize Runner-Up</a></strong> (only recipient across the UK), British Machine Vision Association</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">2022</span>
+                            <span><strong><a href="https://twitter.com/CVPR/status/1539772091112857600" target="_blank" rel="noopener">CVPR Best Paper Nominee</a></strong> (First-authored, 33/8161 — <a href="https://groups.inf.ed.ac.uk/vico/research/MTPSL/" target="_blank" rel="noopener">MTPSL</a>), IEEE/CVF CVPR</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">2018–2021</span>
+                            <span><strong>IGS PhD Scholarship</strong>, School of Informatics, University of Edinburgh</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">2017</span>
+                            <span><strong>Best Paper Award</strong> (First-authored), International Conference on Image and Graphics (ICIG)</span>
+                        </li>
+                        <li>
+                            <span class="academic-list__label">2017</span>
+                            <span><strong>Student Fellowship</strong>, Royal Society Advanced Newton Fellowship Program &amp; NSFC</span>
+                        </li>
+                    </ul>
                 </section>
             </div>
         </div>
