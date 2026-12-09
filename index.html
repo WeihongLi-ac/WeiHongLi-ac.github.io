@@ -422,11 +422,35 @@
             }
 
             .home-intro .opportunities {
+                --opportunities-top: calc(var(--site-sticky-offset, var(--site-nav-height, 4.5rem)) + clamp(1.75rem, 3.75vw, 3rem));
                 grid-area: opportunities;
                 align-self: start;
                 position: sticky;
-                top: calc(var(--site-sticky-offset, var(--site-nav-height, 4.5rem)) + clamp(1.75rem, 3.75vw, 3rem));
+                top: var(--opportunities-top);
+                max-height: calc(100vh - var(--opportunities-top) - 1.25rem);
+                max-height: calc(100dvh - var(--opportunities-top) - 1.25rem);
+                overflow-y: auto;
+                overscroll-behavior: contain;
                 margin-top: 0;
+            }
+
+            .home-intro .opportunities::-webkit-scrollbar {
+                width: 6px;
+            }
+
+            .home-intro .opportunities::-webkit-scrollbar-track {
+                margin-block: 10px;
+                background: rgba(4, 30, 66, 0.08);
+                border-radius: 3px;
+            }
+
+            .home-intro .opportunities::-webkit-scrollbar-thumb {
+                background: rgba(21, 59, 96, 0.45);
+                border-radius: 3px;
+            }
+
+            .home-intro .opportunities::-webkit-scrollbar-thumb:hover {
+                background: rgba(21, 59, 96, 0.72);
             }
         }
 
