@@ -1,5 +1,6 @@
 :root {
     --site-max-width: 96rem;
+    --site-nav-max-width: 124rem;
     --site-gutter: clamp(1.25rem, 3vw, 2.75rem);
     --site-header-width: 70rem;
     --site-header-space: clamp(1.35rem, 3.4vw, 3rem);
@@ -12,6 +13,12 @@
 
 html {
     scroll-padding-top: calc(var(--site-sticky-offset, var(--site-nav-height, 4.5rem)) + 1.25rem);
+}
+
+@media (min-width: 1960px) {
+    html {
+        font-size: clamp(100%, min(0.82vw, 1.55vh), 192%);
+    }
 }
 
 .container {
@@ -28,7 +35,7 @@ html {
     overflow: hidden;
     padding-block: calc(var(--site-nav-height, 4.5rem) + var(--site-header-space)) var(--site-header-space);
     color: #f6f9ff;
-    background: #071832;
+    background: #081832;
 }
 
 .page-header > .container {
@@ -84,11 +91,23 @@ html {
         padding-block: var(--site-nav-height, 4.5rem) 0;
     }
 
+    .hero-backdrop {
+        max-width: calc(var(--site-header-band) * 7.2);
+        margin-inline: auto;
+    }
+
     .page-header > .container {
         display: grid;
         align-content: center;
         min-height: var(--site-header-band);
         padding-block: var(--site-header-band-padding);
+    }
+}
+
+@media (min-width: 1721px) and (min-aspect-ratio: 21 / 10) {
+    .hero-backdrop {
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 4rem, #000 calc(100% - 4rem), transparent);
+        mask-image: linear-gradient(to right, transparent, #000 4rem, #000 calc(100% - 4rem), transparent);
     }
 }
 
