@@ -167,6 +167,11 @@
             transform: translateY(-1px);
         }
 
+        .hero-social-link i,
+        .hero-social-link svg {
+            pointer-events: none;
+        }
+
         .hero-social-link svg {
             display: block;
             width: 1.6rem;
@@ -1168,19 +1173,19 @@
                         <a href="#news" class="btn btn-outline">Latest News</a>
                         <span class="hero-buttons__divider" aria-hidden="true"></span>
                         <div class="hero-socials" aria-label="Academic and social profiles">
-                            <a href="https://scholar.google.com/citations?user=xKKsIxcAAAAJ&amp;hl=zh-CN&amp;authuser=1" target="_blank" rel="noopener" class="hero-social-link" aria-label="Google Scholar" title="Google Scholar">
+                            <a href="https://scholar.google.com/citations?user=xKKsIxcAAAAJ&amp;hl=en" class="hero-social-link" aria-label="Google Scholar" title="Google Scholar">
                                 <i class="fas fa-graduation-cap" aria-hidden="true"></i>
                             </a>
-                            <a href="https://github.com/WeihongLi-ac" target="_blank" rel="noopener" class="hero-social-link" aria-label="GitHub" title="GitHub">
+                            <a href="https://github.com/WeihongLi-ac" class="hero-social-link" aria-label="GitHub" title="GitHub">
                                 <i class="fab fa-github" aria-hidden="true"></i>
                             </a>
-                            <a href="https://linkedin.com/in/wei-hong-li-91394a330" target="_blank" rel="noopener" class="hero-social-link" aria-label="LinkedIn" title="LinkedIn">
+                            <a href="https://www.linkedin.com/in/wei-hong-li-91394a330" class="hero-social-link" aria-label="LinkedIn" title="LinkedIn">
                                 <i class="fab fa-linkedin" aria-hidden="true"></i>
                             </a>
-                            <a href="https://twitter.com/WayHomeLi" target="_blank" rel="noopener" class="hero-social-link" aria-label="Twitter" title="Twitter">
+                            <a href="https://twitter.com/WayHomeLi" class="hero-social-link" aria-label="Twitter" title="Twitter">
                                 <i class="fab fa-twitter" aria-hidden="true"></i>
                             </a>
-                            <a href="https://xhslink.com/o/34qa5YMa7Bl" target="_blank" rel="noopener" class="hero-social-link" aria-label="Xiaohongshu (小红书)" title="小红书">
+                            <a href="https://xhslink.com/o/34qa5YMa7Bl" class="hero-social-link" aria-label="Xiaohongshu (小红书)" title="小红书">
                                 <svg viewBox="0 0 100 33.0" aria-hidden="true" focusable="false">
                                     <path fill-rule="evenodd" d="M41.1 0.8L44.8 2.2L45.2 3.0L40.7 10.5L43.1 10.5L44.9 8.0L45.9 8.0L48.5 9.8L48.2 11.0L42.7 17.2L42.7 17.7L44.0 17.7L47.3 17.2L47.6 20.3L47.3 21.3L45.9 21.6L37.6 22.7L35.5 22.7L35.2 22.1L34.6 18.6L36.8 17.7L39.3 14.8L35.2 14.7L34.6 10.9L38.0 7.1ZM14.8 1.1L19.4 1.2L19.1 29.6L17.9 31.0L16.6 31.6L12.4 31.6L10.0 31.6L9.4 31.0L8.6 27.2L9.3 26.9L14.1 27.4L14.7 26.8ZM80.7 1.1L84.8 1.2L85.1 6.4L93.0 6.4L92.7 5.5L90.3 4.4L90.6 3.1L92.3 1.4L93.6 1.4L96.3 2.8L99.2 5.1L97.2 8.3L95.8 7.8L95.0 8.1L94.5 13.1L94.8 15.2L98.6 15.3L98.1 23.2L97.2 26.8L95.8 28.5L94.4 29.1L88.6 28.7L87.8 25.7L88.2 24.7L92.7 24.9L93.4 24.3L93.9 19.5L92.5 19.1L84.8 19.5L84.8 32.1L80.4 32.1L80.3 19.5L68.7 19.0L68.7 15.3L69.3 15.0L80.3 14.9L80.0 10.2L71.5 10.5L71.2 6.4L80.0 6.4ZM49.1 2.8L64.2 2.8L64.8 3.4L64.8 6.6L64.2 7.2L58.8 6.9L58.4 7.5L58.4 26.2L58.8 26.9L65.3 26.6L65.7 30.7L47.9 31.0L47.4 30.7L47.3 28.5L36.1 30.7L35.2 29.8L34.6 26.7L35.0 26.0L40.9 25.5L46.6 24.1L47.6 24.4L47.6 26.5L48.5 26.9L54.3 26.5L54.3 7.3L48.8 6.9L48.5 3.4ZM7.0 8.0L10.5 8.9L11.1 10.2L8.9 18.5L6.6 23.5L4.7 26.1L4.2 26.3L1.2 24.4L0.8 23.1L4.4 16.8L6.1 11.6L6.4 8.7ZM25.6 8.0L26.9 8.4L28.5 11.7L33.0 23.1L32.3 24.7L29.6 26.1L28.9 26.3L28.3 25.4L26.0 18.1L22.4 10.5L23.1 9.1ZM85.2 10.2L84.8 10.6L84.8 14.9L89.8 15.0L90.6 11.3L90.3 10.3Z"></path>
                                 </svg>
@@ -1202,24 +1207,24 @@
                     <p>
                         I am currently a <strong>Lecturer</strong> (equivalent to assistant professor in the US) within School of Computer Science at the
                         <strong>University of Bristol</strong> and a faculty member of the
-                        <a href="https://uob-mavi.github.io/people/" target="_blank">MAVI group</a>.
-                        I am also a member of <a href="https://ellis.eu/members" target="_blank">ELLIS – the European Laboratory for Learning and Intelligent Systems</a>.
+                        <a href="https://uob-mavi.github.io/people/">MAVI group</a>.
+                        I am also a member of <a href="https://ellis.eu/members">ELLIS – the European Laboratory for Learning and Intelligent Systems</a>.
                     </p>
                     <p>
-                        Prior to Bristol, I was very lucky to work with <a href="http://homepages.inf.ed.ac.uk/hbilen/index.html" target="_blank">Dr. Hakan Bilen</a>
-                        as a PhD student (also supervised by <a href="https://homepages.inf.ed.ac.uk/thospeda/" target="_blank">Prof. Timothy Hospedales</a>) and a postdoc
+                        Prior to Bristol, I was very lucky to work with <a href="http://homepages.inf.ed.ac.uk/hbilen/index.html">Dr. Hakan Bilen</a>
+                        as a PhD student (also supervised by <a href="https://homepages.inf.ed.ac.uk/thospeda/">Prof. Timothy Hospedales</a>) and a postdoc
                         and spent five wonderful years at the <strong>University of Edinburgh</strong>. I have also been a postdoctoral fellow within <a href="https://mmlab.ie.cuhk.edu.hk/people.html">MMLab</a> at the <strong>Chinese University of Hong Kong</strong>, working with
-                        <a href="https://xyue.io" target="_blank">Dr. Xiangyu Yue</a>. Before Edinburgh, I did my master and bachelor at
-                        <strong>Sun Yat-sen University</strong>, working with <a href="http://www.isee-ai.cn/~zhwshi/index.html" target="_blank">Prof. Wei-Shi Zheng</a>
+                        <a href="https://xyue.io">Dr. Xiangyu Yue</a>. Before Edinburgh, I did my master and bachelor at
+                        <strong>Sun Yat-sen University</strong>, working with <a href="http://www.isee-ai.cn/~zhwshi/index.html">Prof. Wei-Shi Zheng</a>
                         who thankfully introduced me to computer vision. During the master program, I was lucky to visit
                         <strong>Queen Mary University of London</strong> to work with
-                        <a href="https://ssgong.github.io" target="_blank">Prof. Shaogang Gong FREng</a>.
+                        <a href="https://ssgong.github.io">Prof. Shaogang Gong FREng</a>.
                     </p>
                     <p>
                         My research interests are in computer vision and machine learning, currently with a focus on Physical Scene Understanding, including physical-aware universal representations, multimodal learning, generative modeling, video understanding etc. My PhD thesis is awarded the
-                        BMVA <a href="https://www.bmva.org/bursaries/sullivan-prize.html" target="_blank">Sullivan Doctoral Thesis Prize Runner-Up</a>.
-                        My <a href="https://groups.inf.ed.ac.uk/vico/research/MTPSL/" target="_blank">MTPSL</a> paper is awarded the
-                        <a href="https://twitter.com/CVPR/status/1539772091112857600" target="_blank">CVPR 2022 Best Paper Nominees</a>. I was awarded the <a href="https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/">NVIDIA Academic Grant</a> as PI and am Co-I of the Horizon Europe <a href="https://cordis.europa.eu/project/id/101298706">WeHear</a> project.
+                        BMVA <a href="https://www.bmva.org/bursaries/sullivan-prize.html">Sullivan Doctoral Thesis Prize Runner-Up</a>.
+                        My <a href="https://groups.inf.ed.ac.uk/vico/research/MTPSL/">MTPSL</a> paper is awarded the
+                        <a href="https://twitter.com/CVPR/status/1539772091112857600">CVPR 2022 Best Paper Nominees</a>. I was awarded the <a href="https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/">NVIDIA Academic Grant</a> as PI and am Co-I of the Horizon Europe <a href="https://cordis.europa.eu/project/id/101298706">WeHear</a> project.
                         I serve as Area Chair at ICML'27, ICLR'26'27 and NeurIPS'26, Senior Area Chair at ICME'26, and have been a reviewer for top-tier conferences such as CVPR, ICCV, NeurIPS and journals such as TPAMI et al and
                         received the top reviewer award at NeurIPS'23'24. I am a primary organizer of a series of workshops on Universal Representations, including the <a href="https://sites.google.com/view/universalrepresentations">Universal Representations for Computer Vision (URCV) workshop</a> at BMVC'22, and <a href="https://uniworld-ai.github.io">UniWorld Workshop</a> at ECCV'26 and ICLR'27.
                     </p>
@@ -1347,7 +1352,7 @@
                         <div class="news-item">
                             <span class="news-date">July 2025:</span>
                             <div>
-                                I am excited to join the University of Bristol as a Lecturer and a core faculty within the <a href="https://uob-mavi.github.io/people/" target="_blank">MAVI group</a>!
+                                I am excited to join the University of Bristol as a Lecturer and a core faculty within the <a href="https://uob-mavi.github.io/people/">MAVI group</a>!
                             </div>
                         </div>
                         <div class="news-item">
@@ -1359,7 +1364,7 @@
                         <div class="news-item">
                             <span class="news-date">March 2025:</span>
                             <div>
-                                I will join the University of Bristol as a Lecturer (Assistant Professor) and will be co-leading the <a href="https://uob-mavi.github.io/people/" target="_blank">MAVI group</a> in fall 2025!
+                                I will join the University of Bristol as a Lecturer (Assistant Professor) and will be co-leading the <a href="https://uob-mavi.github.io/people/">MAVI group</a> in fall 2025!
                             </div>
                         </div>
                         <div class="news-item">
@@ -1371,7 +1376,7 @@
                         <div class="news-item">
                             <span class="news-date">November 2024:</span>
                             <div>
-                                Received the <a href="https://neurips.cc/Conferences/2024/ProgramCommittee" target="_blank">Top Reviewer Award at NeurIPS 2024</a>.
+                                Received the <a href="https://neurips.cc/Conferences/2024/ProgramCommittee">Top Reviewer Award at NeurIPS 2024</a>.
                             </div>
                         </div>
                         <div class="news-item">
@@ -1692,7 +1697,7 @@
                         </li>
                         <li>
                             <span class="academic-list__label">Workshop Organizer</span>
-                            <span>Primary Organizer of <a href="https://uniworld-ai.github.io" target="_blank" rel="noopener">UniWorld Workshop</a> (ECCV 2026, ICLR 2027) and <a href="https://sites.google.com/view/universalrepresentations" target="_blank" rel="noopener">Universal Representations for Computer Vision (URCV) Workshop</a> (BMVC 2022)</span>
+                            <span>Primary Organizer of <a href="https://uniworld-ai.github.io">UniWorld Workshop</a> (ECCV 2026, ICLR 2027) and <a href="https://sites.google.com/view/universalrepresentations">Universal Representations for Computer Vision (URCV) Workshop</a> (BMVC 2022)</span>
                         </li>
                         <li>
                             <span class="academic-list__label">Seminar Organizer</span>
@@ -1715,23 +1720,23 @@
                     <ul class="academic-list academic-list--awards">
                         <li>
                             <span class="academic-list__label">2026</span>
-                            <span><strong><a href="https://cordis.europa.eu/project/id/101298706" target="_blank" rel="noopener">Horizon Europe Research Grant (WeHear)</a></strong> (Co-Investigator), European Union</span>
+                            <span><strong><a href="https://cordis.europa.eu/project/id/101298706">Horizon Europe Research Grant (WeHear)</a></strong> (Co-Investigator), European Union</span>
                         </li>
                         <li>
                             <span class="academic-list__label">2026</span>
-                            <span><strong><a href="https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/" target="_blank" rel="noopener">NVIDIA Academic Grant</a></strong> (Principal Investigator)</span>
+                            <span><strong><a href="https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/">NVIDIA Academic Grant</a></strong> (Principal Investigator)</span>
                         </li>
                         <li>
                             <span class="academic-list__label">2023, 2024</span>
-                            <span><strong><a href="https://neurips.cc/Conferences/2024/ProgramCommittee" target="_blank" rel="noopener">Top Reviewer Award</a></strong>, NeurIPS</span>
+                            <span><strong><a href="https://neurips.cc/Conferences/2024/ProgramCommittee">Top Reviewer Award</a></strong>, NeurIPS</span>
                         </li>
                         <li>
                             <span class="academic-list__label">2022</span>
-                            <span><strong><a href="https://www.bmva.org/bursaries/sullivan-prize.html" target="_blank" rel="noopener">BMVA Sullivan Doctoral Thesis Prize Runner-Up</a></strong> (only recipient across the UK), British Machine Vision Association</span>
+                            <span><strong><a href="https://www.bmva.org/bursaries/sullivan-prize.html">BMVA Sullivan Doctoral Thesis Prize Runner-Up</a></strong> (only recipient across the UK), British Machine Vision Association</span>
                         </li>
                         <li>
                             <span class="academic-list__label">2022</span>
-                            <span><strong><a href="https://twitter.com/CVPR/status/1539772091112857600" target="_blank" rel="noopener">CVPR Best Paper Nominee</a></strong> (First-authored, 33/8161 — <a href="https://groups.inf.ed.ac.uk/vico/research/MTPSL/" target="_blank" rel="noopener">MTPSL</a>), IEEE/CVF CVPR</span>
+                            <span><strong><a href="https://twitter.com/CVPR/status/1539772091112857600">CVPR Best Paper Nominee</a></strong> (First-authored, 33/8161 — <a href="https://groups.inf.ed.ac.uk/vico/research/MTPSL/">MTPSL</a>), IEEE/CVF CVPR</span>
                         </li>
                         <li>
                             <span class="academic-list__label">2018–2021</span>
