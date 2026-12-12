@@ -1,6 +1,6 @@
 :root {
     --site-max-width: 96rem;
-    --site-nav-max-width: 124rem;
+    --site-nav-max-width: 112rem;
     --site-gutter: clamp(1.25rem, 3vw, 2.75rem);
     --site-header-width: 70rem;
     --site-header-space: clamp(1.35rem, 3.4vw, 3rem);
@@ -15,9 +15,10 @@ html {
     scroll-padding-top: calc(var(--site-sticky-offset, var(--site-nav-height, 4.5rem)) + 1.25rem);
 }
 
-@media (min-width: 1960px) {
+@media (min-width: 2600px) {
     html {
-        font-size: clamp(100%, min(0.82vw, 1.55vh), 192%);
+        /* 19.5rem * 7.5 = 146.25rem -> 100vw / 146.25 = 0.6838vw locks banner to native 7.5:1 */
+        font-size: clamp(100%, min(0.6838vw, 1.65vh), 165%);
     }
 }
 
@@ -74,6 +75,12 @@ html {
     object-position: center 50%;
 }
 
+@media (min-width: 1721px) and (max-width: 2160px) {
+    :root {
+        --site-header-band: 17.25rem;
+    }
+}
+
 @media (min-width: 769px) and (max-width: 1720px) {
     :root {
         --site-header-band: 15.25rem;
@@ -92,7 +99,7 @@ html {
     }
 
     .hero-backdrop {
-        max-width: calc(var(--site-header-band) * 7.2);
+        max-width: calc(var(--site-header-band) * 8);
         margin-inline: auto;
     }
 
@@ -104,10 +111,10 @@ html {
     }
 }
 
-@media (min-width: 1721px) and (min-aspect-ratio: 21 / 10) {
+@media (min-width: 1721px) and (min-aspect-ratio: 23 / 10) {
     .hero-backdrop {
-        -webkit-mask-image: linear-gradient(to right, transparent, #000 4rem, #000 calc(100% - 4rem), transparent);
-        mask-image: linear-gradient(to right, transparent, #000 4rem, #000 calc(100% - 4rem), transparent);
+        -webkit-mask-image: linear-gradient(to right, transparent, #000 3.5rem, #000 calc(100% - 3.5rem), transparent);
+        mask-image: linear-gradient(to right, transparent, #000 3.5rem, #000 calc(100% - 3.5rem), transparent);
     }
 }
 
